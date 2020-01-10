@@ -15,5 +15,13 @@ WebBrowser openUrl: にてエラーが発生します。
 UNIXファミリーである二つはコマンドラインにバイパスするだけで開くことができるのですが
 Winowsだけは shell32 API にバイパスするためこの試みは失敗します。
 
+```
+openOn: anURLString
+	"
+	self openOn: 'http://www.pharo.org'
+	"
+	^self shellExecute: 'open' file: anURLString parameters: '' directory: '' show: 5 "SW_SHOW"
+```
+
 WebBrowserが悪いわけではありません。
 UNIXファミリーがたまたま URL形式のローカルフォルダを扱えることに依存したバッドノウハウでした。
