@@ -23,5 +23,17 @@ openOn: anURLString
 	^self shellExecute: 'open' file: anURLString parameters: '' directory: '' show: 5 "SW_SHOW"
 ```
 
+```
+shellExecute: lpOperation file: lpFile parameters: lpParameters directory: lpDirectory show: nShowCmd	
+	
+	^self ffiCall: #( 
+			FFIConstantHandle ShellExecuteA(
+     				0,
+     				String* lpOperation,
+         			String* lpFile,
+     				String* lpParameters,
+     				String* lpDirectory,
+        			int nShowCmd)) module: #shell32
+```
 WebBrowserが悪いわけではありません。
 UNIXファミリーがたまたま URL形式のローカルフォルダを扱えることに依存したバッドノウハウでした。
