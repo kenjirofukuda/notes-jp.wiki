@@ -5,6 +5,7 @@ Pharo 6.1 にて ネイティブOSのフォルダを開く必要が生じまし�
 * Ubuntu - Nautilus
 * Windows - Exploler
 * macOS - Finder
+
 などです。
 
 # 経緯
