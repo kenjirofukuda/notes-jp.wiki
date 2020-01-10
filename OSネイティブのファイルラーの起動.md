@@ -6,10 +6,12 @@ Pharo 6.1 にて ネイティブOSのフォルダを開く必要が生じまし�
 
 選択肢としては
 1. [OSシリーズ](http://smalltalkhub.com/#!/~OS) (OS-Linux-Ubuntu, OS-OSX, OS-Windows,...) 
-1. [WebBrowser](http://smalltalkhub.com/#!/~TorstenBergmann/WebBrowser)
 1. pharo-launcherの 'Show in folder' 機能の抽出
+1. [WebBrowser](http://smalltalkhub.com/#!/~TorstenBergmann/WebBrowser)
 
-理想は、機能が
+1. 出来なくはないが、Imageがプラットフォームに固定される。また Baseline切り分けが面倒
+1. 機能が保証されているため確実だが、面倒
+1. 簡単そう
 
 `WebBrowser openOn: self document appConfigDirectory resolve asUrl`
 
