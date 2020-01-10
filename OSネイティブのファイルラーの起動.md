@@ -5,8 +5,8 @@ Pharo 6.1 にて ネイティブOSのフォルダを開く必要が生じまし�
 * macOS - Finder
 
 選択肢としては
-* [OSシリーズ](http://smalltalkhub.com/#!/~OS) (OS-Linux-Ubuntu, OS-OSX, OS-Windows) 
-* WebBrowser
+* [OSシリーズ](http://smalltalkhub.com/#!/~OS) (OS-Linux-Ubuntu, OS-OSX, OS-Windows,...) 
+* [WebBrowser](http://smalltalkhub.com/#!/~TorstenBergmann/WebBrowser)
 * pharo-launcherの 'Show in folder' 機能の抽出
 
 `WebBrowser openOn: self document appConfigDirectory resolve asUrl`
