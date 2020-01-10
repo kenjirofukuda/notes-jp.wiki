@@ -16,7 +16,8 @@ UNIXファミリーである二つはコマンドラインにバイパスする�
 Winowsだけは shell32 API にバイパスするためこの試みは失敗します。
 
 
-WBWindowsWebBrowser class>>#shellExecute:file:parameters:directory:show:
+
+WBWindowsWebBrowser class>>#openOn:
 
 ```
 openOn: anURLString
@@ -25,6 +26,8 @@ openOn: anURLString
 	"
 	^self shellExecute: 'open' file: anURLString parameters: '' directory: '' show: 5 "SW_SHOW"
 ```
+
+WBWindowsWebBrowser class>>#shellExecute:file:parameters:directory:show:
 
 ```
 shellExecute: lpOperation file: lpFile parameters: lpParameters directory: lpDirectory show: nShowCmd	
