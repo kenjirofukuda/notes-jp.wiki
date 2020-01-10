@@ -1,3 +1,4 @@
+# 経緯
 Pharo 6.1 にて ネイティブOSのフォルダを開く必要が生じました。
 
 * Ubuntu - Nautilus
@@ -13,6 +14,8 @@ Pharo 6.1 にて ネイティブOSのフォルダを開く必要が生じまし�
 1. 出来なくはないが、`Image`がプラットフォームに固定される。また Baseline切り分けが面倒
 1. 機能が保証されているため確実だが、面倒
 1. 簡単そう
+
+# WebBrowser で実装してみる
 
 `WebBrowser openOn: self document appConfigDirectory resolve asUrl`
 
