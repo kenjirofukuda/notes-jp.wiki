@@ -15,6 +15,9 @@ WebBrowser openUrl: にてエラーが発生します。
 UNIXファミリーである二つはコマンドラインにバイパスするだけで開くことができるのですが
 Winowsだけは shell32 API にバイパスするためこの試みは失敗します。
 
+
+WBWindowsWebBrowser class>>#shellExecute:file:parameters:directory:show:
+
 ```
 openOn: anURLString
 	"
