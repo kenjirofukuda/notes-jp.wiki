@@ -65,5 +65,6 @@ UNIXファミリーがたまたま URL形式のローカルフォルダを扱え
 
 # 結論
 
-遠回りしても、pharo-launcherの'Show in folder' 機能の抽出
+遠回りしても、pharo-launcherの'Show in folder' 機能の抽出が必要
 
+そもそもWebBrowserはモダンな Pharo 7.0以降をサポートしていません
