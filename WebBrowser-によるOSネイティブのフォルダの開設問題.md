@@ -65,5 +65,5 @@ UNIXファミリーがたまたま URL形式のローカルフォルダを扱え
 
 # 結論
 
-遠回りしても、pharo-launcherの機能抽出を行う。
+遠回りしても、pharo-launcherの'Show in folder' 機能の抽出
 
