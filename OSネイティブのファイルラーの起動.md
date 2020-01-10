@@ -5,7 +5,7 @@ Pharo 6.1 にて WebBrowser を使用して ネイティブOSのフォルダを�
 * macOS - Finder
 
 選択肢としては
-* OS シリーズ (OS-Ubuntu, OS-OSX, OS-Windows)
+* [OSシリーズ](http://smalltalkhub.com/#!/~OS) (OS-Linux-Ubuntu, OS-OSX, OS-Windows) 
 * WebBrowser
 * pharo-launcherの 'Show in folder' 機能の抽出
 
