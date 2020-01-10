@@ -4,6 +4,11 @@ Pharo 6.1 にて WebBrowser を使用して ネイティブOSのフォルダを�
 * Windows - Exploler
 * macOS - Finder
 
+選択肢としては
+* OS シリーズ (OS-Ubuntu, OS-OSX, OS-Windows)
+* WebBrowser
+* pharo-launcherの 'Show in folder' 機能の抽出
+
 `WebBrowser openOn: self document appConfigDirectory resolve asUrl`
 
 最初の実装が macOS でした。
