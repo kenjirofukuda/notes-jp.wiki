@@ -9,6 +9,8 @@ Pharo 6.1 にて ネイティブOSのフォルダを開く必要が生じまし�
 1. pharo-launcherの 'Show in folder' 機能の抽出
 1. [WebBrowser](http://smalltalkhub.com/#!/~TorstenBergmann/WebBrowser)
 
+
+
 1. 出来なくはないが、`Image`がプラットフォームに固定される。また Baseline切り分けが面倒
 1. 機能が保証されているため確実だが、面倒
 1. 簡単そう
