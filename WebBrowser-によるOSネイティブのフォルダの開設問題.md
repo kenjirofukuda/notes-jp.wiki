@@ -67,4 +67,8 @@ UNIXファミリーがたまたま URL形式のローカルフォルダを扱え
 
 遠回りしても、pharo-launcherの'Show in folder' 機能の抽出が必要
 
-そもそもWebBrowserはモダンな Pharo 7.0以降をサポートしていません
+そもそも
+古いPharo 6.1 を選択したのは、Pharo 6.0未満の mcz形式のプロジェクト群を Iceberg主流の比較的最新のPharo（Pharo 7.0以降）に移行する際に
+構造の差異による修正の量を最小限に抑えるためでした。
+
+またWebBrowserはモダンな Pharo 7.0以降をサポートしていません
