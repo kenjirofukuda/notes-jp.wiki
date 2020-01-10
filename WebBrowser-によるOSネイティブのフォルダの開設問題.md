@@ -15,6 +15,9 @@ Pharo 6.1 にて ネイティブOSのフォルダを開く必要が生じまし�
 1. 機能が保証されているため確実だが、面倒
 1. 簡単そう
 
+OSPlatformのディスパッチによるextensionとして実装しようとしました。
+ですが既知の解決方法があるはずだと安易な考えで WebBrowserを選択しました。
+
 # WebBrowser で実装してみる
 
 `WebBrowser openOn: self document appConfigDirectory resolve asUrl`
@@ -59,3 +62,8 @@ shellExecute: lpOperation file: lpFile parameters: lpParameters directory: lpDir
 
 WebBrowserが悪いわけではありません。
 UNIXファミリーがたまたま URL形式のローカルフォルダを扱えることに依存したバッドノウハウでした。
+
+# 結論
+
+遠回りしても、pharo-launcherの機能抽出を行う。
+
