@@ -1,4 +1,4 @@
-Pharo 6.1 にて WebBrowser を使用して ネイティブOSのフォルダを開く必要が生じました。
+Pharo 6.1 にて ネイティブOSのフォルダを開く必要が生じました。
 
 * Ubuntu - Nautilus
 * Windows - Exploler
