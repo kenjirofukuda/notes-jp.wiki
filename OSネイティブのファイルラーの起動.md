@@ -1,11 +1,11 @@
+Pharo 6.1 にて WebBrowser を使用して ネイティブOSのフォルダを開くことにしました。
+
 Pharoにて
 OSネイティブのファイラーを起動する。
 
 * Ubuntu - Nautilus
 * Windows - Exploler
 * macOS - Finder
-
-Pharo 6.1 にて WebBrowser を使用して ネイティブOSのフォルダを開くことにしました。
 
 `WebBrowser openOn: self document appConfigDirectory resolve asUrl`
 
