@@ -7,6 +7,8 @@ OSネイティブのファイラーを起動する。
 
 Pharo 6.1 にて WebBrowser を使用して ネイティブOSのフォルダを開くことにしました。
 
+`WebBrowser openOn: self document appConfigDirectory resolve asUrl`
+
 最初の実装が macOS でした。
 Terminal にて open コマンドが file:/// 形式の URI を扱えることを利用しました。
 Ubuntu も同様に xdg-open が機能するためこの試みでOKと思いました。
@@ -41,5 +43,9 @@ shellExecute: lpOperation file: lpFile parameters: lpParameters directory: lpDir
      				String* lpDirectory,
         			int nShowCmd)) module: #shell32
 ```
+
+
+
+
 WebBrowserが悪いわけではありません。
 UNIXファミリーがたまたま URL形式のローカルフォルダを扱えることに依存したバッドノウハウでした。
