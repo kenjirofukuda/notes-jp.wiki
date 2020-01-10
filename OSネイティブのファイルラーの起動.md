@@ -1,7 +1,4 @@
-Pharo 6.1 にて WebBrowser を使用して ネイティブOSのフォルダを開くことにしました。
-
-Pharoにて
-OSネイティブのファイラーを起動する。
+Pharo 6.1 にて WebBrowser を使用して ネイティブOSのフォルダを開く必要が生じました。
 
 * Ubuntu - Nautilus
 * Windows - Exploler
