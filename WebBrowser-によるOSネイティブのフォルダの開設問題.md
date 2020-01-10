@@ -16,7 +16,7 @@ Pharo 6.1 にて ネイティブOSのフォルダを開く必要が生じまし�
 
 Pharoはポリシーによりバージョン間の互換性よりも革新を目指いしているため、常用していたパッケージ, クラス, メソッドがばっさり切り捨てられるのは日常茶飯事です。（告知にて了承事項ではありますが）
 
-#選択肢
+# 選択肢
 
 1. [OSシリーズ](http://smalltalkhub.com/#!/~OS) (OS-Linux-Ubuntu, OS-OSX, OS-Windows,...) 
 1. pharo-launcherの'Show in folder' 機能の抽出
