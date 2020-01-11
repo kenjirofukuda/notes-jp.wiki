@@ -21,11 +21,13 @@ Pharoはポリシーによりバージョン間の互換性よりも革新を目
 1. [OSシリーズ](http://smalltalkhub.com/#!/~OS) (OS-Linux-Ubuntu, OS-OSX, OS-Windows,...) 
 1. pharo-launcherの'Show in folder' 機能の抽出
 1. [WebBrowser](http://smalltalkhub.com/#!/~TorstenBergmann/WebBrowser)
+1. NativeBrowserOpenVisitor (Pharo 8.0)
 
 所感は
 1. 出来なくはないが、`Image`がプラットフォームに固定される。また Baseline切り分けが面倒
 1. 機能が保証されているため確実だが、面倒
 1. 簡単そう
+1. Pharo 8.0 以降
 
 OSPlatformのディスパッチによるextensionとして実装しようとしました。
 ですが既知の解決方法があるはずだと安易な考えで WebBrowserを選択しました。
