@@ -2,7 +2,7 @@
 * OSProcess
 * OSSubprocess
 * OS
-** OS-OSX
-** OS-Linux-Ubuntu
-** OS-Windows
+*  OS-OSX
+*  OS-Linux-Ubuntu
+*  OS-Windows
 * LibC
