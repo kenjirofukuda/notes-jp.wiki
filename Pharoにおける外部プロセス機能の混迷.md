@@ -26,5 +26,5 @@
 
 # LibC
 
-* Pharo 5.0 から
+* Pharo 5.0 ~ 
 * 簡単に使いたい resultOfCommand: は Pharo 7.0 以降
