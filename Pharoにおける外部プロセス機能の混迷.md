@@ -28,3 +28,5 @@
 
 * Pharo 5.0 ~ 
 * 簡単に使いたい resultOfCommand: は Pharo 7.0 以降
+## 参考
+* https://fuhrmanator.github.io/2019/03/16/LibC-Pharo-experiments.html
