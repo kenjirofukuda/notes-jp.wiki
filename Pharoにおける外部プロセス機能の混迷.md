@@ -8,13 +8,16 @@
 
 # OSProcess
 
-* Pharo 2.0 ~ Pharo 6.0。
+* Pharo 2.0 ~ Pharo 6.0
 * 64bitで問題がある（らしい）
 * 大きなパッケージコスト
 * カタログ上のサポート (Pharo 6.0)
 
 # OSSubprocess
 
+私は未使用
+
+* Pharo 6.0 ~ Pharo *.0
 
 # OS
 
