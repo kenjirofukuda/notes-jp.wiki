@@ -15,9 +15,13 @@
 
 # OSSubprocess
 
-私は未使用
-
+* 私は未使用
+* *NIXファミリー中心 WindowsはProcessWrapperを使用したほうが良い
 * Pharo 6.0 ~ Pharo *.0
+
+# ProcessWrapper
+* Windowsに特化
+* https://github.com/hernanmd/ProcessWrapper
 
 # OS
 
