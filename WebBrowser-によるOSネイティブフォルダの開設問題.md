@@ -21,7 +21,7 @@ Pharoはポリシーによりバージョン間の互換性よりも革新を目
 1. [OSシリーズ](https://github.com/astares/Pharo-OS-Windows) (OS-Linux-Ubuntu, OS-OSX, OS-Windows,...) 
 1. pharo-launcherの'Show in folder' 機能の抽出
 1. [WebBrowser](http://smalltalkhub.com/#!/~TorstenBergmann/WebBrowser)
-1. NativeBrowserOpenVisitor (Pharo 8.0)
+1. [Native-Browser](https://github.com/pharo-project/pharo/tree/Pharo8.0/src/Native-Browser) (Pharo 8.0)
 
 所感は
 1. 出来なくはないが、`Image`がプラットフォームに固定される。また Baseline切り分けが面倒
