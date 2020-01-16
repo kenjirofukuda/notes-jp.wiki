@@ -8,6 +8,7 @@ Pharo 8.0 に素の Roassal3 をインストールしたら瞬時に完了した
 * RTView -> RSCanvas
 * element -> yourself
 * removeAllEdges -> edges copy do: #remove
+* trachelsシェイプに手を出さなくても色、幅変更可能
 
 ## Annimation
 
