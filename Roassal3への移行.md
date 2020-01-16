@@ -8,3 +8,16 @@ Pharo 8.0 に素の Roassal3 をインストールしたら瞬時に完了した
 * RTView -> RSCanvas
 * element -> yourself
 * removeAllEdges -> edges copy do: #remove
+
+## Annimation
+
+# Roassal2
+
+```
+| v a |
+v := RTView new.
+...
+a := RTAnimation new.
+a blockToExecute: [ ... ].
+a inView: v.
+```
