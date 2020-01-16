@@ -1,0 +1,10 @@
+Roassal2は巨大なうえに不安定。
+
+Pharo 8.0 に素の Roassal3 をインストールしたら瞬時に完了した。
+
+# 以降の要点
+
+* RT, TR -> RS
+* RTView -> RSCanvas
+* element -> yourself
+* removeAllEdges -> edges copy do: #remove
