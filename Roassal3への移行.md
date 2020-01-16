@@ -11,7 +11,7 @@ Pharo 8.0 に素の Roassal3 をインストールしたら瞬時に完了した
 
 ## Annimation
 
-# Roassal2
+### Roassal2
 
 ```
 | v a |
@@ -21,4 +21,18 @@ a := RTAnimation new.
 a intervalInMilliseconds: n.
 a blockToExecute: [ ... ].
 a inView: v.
+^ v 
+```
+
+### Roassal3
+
+```
+| c a |
+c := RSCanvas new.
+...
+c newAnimation 
+  repeat;
+  delay: ... ;
+  onStepDo: [ :t | ... ].
+^ c
 ```
