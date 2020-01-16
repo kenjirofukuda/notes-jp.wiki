@@ -18,6 +18,7 @@ Pharo 8.0 に素の Roassal3 をインストールしたら瞬時に完了した
 v := RTView new.
 ...
 a := RTAnimation new.
+a intervalInMilliseconds: n.
 a blockToExecute: [ ... ].
 a inView: v.
 ```
