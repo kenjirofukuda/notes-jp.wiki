@@ -2,6 +2,7 @@
 
 あまりきれいな対策ではないが以下のコードを適用することで妥協する。
 
+# Pharo 9.0 以下共通
 ```
 fixLocalPath: aPathString
 	| workingDirPath |
@@ -14,6 +15,7 @@ fixLocalPath: aPathString
 ```
 
 
+# Pharo 7.0, Pharo 8.0, Pharo 9.0 
 ```
 addTree: aFileNameOrDirectory removingFirstCharacters: n match: aBlock
 	| dir relativePath matches localName logging |
@@ -31,6 +33,39 @@ addTree: aFileNameOrDirectory removingFirstCharacters: n match: aBlock
 			newMember := e isDirectory
 				ifTrue: [ self memberClass newFromDirectory: e asFileReference ]
 				ifFalse: [ self memberClass newFromFile: e asFileReference ].
+			localName := self fixLocalPath: (relativePath / e name) fullName.
+			logging
+				ifTrue: [ {newMember . 'localFileName:' . localName} traceCr ].
+			newMember localFileName: localName.
+			self addMember: newMember.
+			e isDirectory
+				ifTrue: [ 
+					self
+						addTree: e asFileReference
+						removingFirstCharacters: n
+						match: aBlock ] ]
+```
+
+# Pharo 6.1 
+上記との違いは、newMember にて asFileReference ではなく、fullName を適用しなければならないことである。
+
+```
+addTree: aFileNameOrDirectory removingFirstCharacters: n match: aBlock
+	| dir relativePath matches localName logging |
+	logging := false.
+	logging
+		ifTrue: [ {'addTree:' . aFileNameOrDirectory . 'removingFirstCharacters:' . n} traceCr ].
+	dir := aFileNameOrDirectory asFileReference.
+	relativePath := (dir fullName allButFirst: n) asFileReference.
+	logging
+		ifTrue: [ {'relativePath' . relativePath} traceCr ].
+	matches := dir entries select: [ :entry | aBlock value: entry ].
+	matches
+		do: [ :e | 
+			| newMember |
+			newMember := e isDirectory
+				ifTrue: [ self memberClass newFromDirectory: e fullName ]
+				ifFalse: [ self memberClass newFromFile: e fullName ].
 			localName := self fixLocalPath: (relativePath / e name) fullName.
 			logging
 				ifTrue: [ {newMember . 'localFileName:' . localName} traceCr ].
