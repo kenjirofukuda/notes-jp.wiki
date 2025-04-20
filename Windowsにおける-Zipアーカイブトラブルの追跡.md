@@ -1,6 +1,3 @@
-# 原因
-相対パスに fullName を適用すると、Linux は相対パスのままで、Windows は ワーキングディレクトリを伴った絶対パスに変換されてしまう。
-
 ## Linux
 ```
 an Array('relativePath' File @ /)
@@ -24,3 +21,8 @@ an Array(a ZipNewFileMember(/H:/Pharo/images/Pharo 8.0 - 64bit/GdsFeel/.editlibs
 ...
 ```
 localFileName: **H:\Pharo\images\Pharo 8.0 - 64bit**\PC.structure
+
+相対パスに fullName を適用すると、Linux は相対パスのままで、Windows は ワーキングディレクトリを伴った絶対パスに変換されてしまう。
+fullName を適用することに対してどちらが正しいかというよりも、アーカイブメンバーにフルパスを入れたくはないので、Linuxの方を正しい挙動であるとして対策する。
+
+
