@@ -1,3 +1,7 @@
+# cl-liballegro-nuklear の example.lisp を実行
+
+
+```
 Unknown CFFI type CL-LIBALLEGRO-NUKLEAR:EDIT-TYPES
    [Condition of type CFFI::UNDEFINED-FOREIGN-TYPE-ERROR]
 
