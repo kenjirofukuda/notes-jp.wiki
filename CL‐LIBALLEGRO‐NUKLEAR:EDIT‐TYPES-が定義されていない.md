@@ -1,3 +1,5 @@
+# cl-allegro-nuklear/src/example.lisp にて slime-eval-buffer
+
 
 ```
 Unknown CFFI type CL-LIBALLEGRO-NUKLEAR:EDIT-TYPES
