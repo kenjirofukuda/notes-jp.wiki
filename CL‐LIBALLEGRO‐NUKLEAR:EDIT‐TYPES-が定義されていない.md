@@ -1,5 +1,6 @@
 # cl-allegro-nuklear/src/example.lisp にて slime-eval-buffer
 
+nuklear 学習の手始めに　example.lisp を試してみましたが、以下のエラーで勧めませんでした。
 
 ```
 Unknown CFFI type CL-LIBALLEGRO-NUKLEAR:EDIT-TYPES
