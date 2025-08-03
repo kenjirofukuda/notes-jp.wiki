@@ -1,5 +1,6 @@
 # cl-liballegro-nuklear の example.lisp を実行
 
+nuklear 学位集の手始めに example.lisp にて slime-eval-buffer を実行してみました。
 
 ```
 Unknown CFFI type CL-LIBALLEGRO-NUKLEAR:EDIT-TYPES
@@ -47,7 +48,7 @@ show
 
 ```
 $ neofetch --off
-enjiro@u2204lts 
+kenjiro@u2204lts 
 ---------------- 
 OS: Ubuntu 22.04.5 LTS x86_64 
 Host: VirtualBox 1.2 
