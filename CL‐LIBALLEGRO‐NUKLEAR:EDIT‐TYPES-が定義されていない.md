@@ -46,27 +46,24 @@ show
 ```
 
 ```
-$ neofetch
-            .-/+oossssoo+/-.               kenjiro@u2204lts 
-        `:+ssssssssssssssssss+:`           ---------------- 
-      -+ssssssssssssssssssyyssss+-         OS: Ubuntu 22.04.5 LTS x86_64 
-    .ossssssssssssssssssdMMMNysssso.       Host: VirtualBox 1.2 
-   /ssssssssssshdmmNNmmyNMMMMhssssss/      Kernel: 6.8.0-65-generic 
-  +ssssssssshmydMMMMMMMNddddyssssssss+     Uptime: 1 day, 2 hours, 38 mins 
- /sssssssshNMMMyhhyyyyhmNMMMNhssssssss/    Packages: 2175 (dpkg), 24 (snap) 
-.ssssssssdMMMNhsssssssssshNMMMdssssssss.   Shell: bash 5.1.16 
-+sssshhhyNMMNyssssssssssssyNMMMysssssss+   Resolution: 1920x1812 
-ossyNMMMNyMMhsssssssssssssshmmmhssssssso   DE: GNOME 42.9 
-ossyNMMMNyMMhsssssssssssssshmmmhssssssso   WM: Mutter 
-+sssshhhyNMMNyssssssssssssyNMMMysssssss+   WM Theme: Adwaita 
-.ssssssssdMMMNhsssssssssshNMMMdssssssss.   Theme: Yaru [GTK2/3] 
- /sssssssshNMMMyhhyyyyhdNMMMNhssssssss/    Icons: Yaru [GTK2/3] 
-  +sssssssssdmydMMMMMMMMddddyssssssss+     Terminal: gnome-terminal 
-   /ssssssssssshdmNNNNmyNMMMMhssssss/      CPU: AMD Ryzen 5 5625U with Radeon Graphics (2) @ 2.295GHz 
-    .ossssssssssssssssssdMMMNysssso.       GPU: 00:02.0 VMware SVGA II Adapter 
-      -+sssssssssssssssssyyyssss+-         Memory: 6952MiB / 7846MiB 
-        `:+ssssssssssssssssss+:`
-            .-/+oossssoo+/-.                                       
-                                                                   
+$ neofetch --off
+enjiro@u2204lts 
+---------------- 
+OS: Ubuntu 22.04.5 LTS x86_64 
+Host: VirtualBox 1.2 
+Kernel: 6.8.0-65-generic 
+Uptime: 1 day, 2 hours, 48 mins 
+Packages: 2175 (dpkg), 24 (snap) 
+Shell: bash 5.1.16 
+Resolution: 1920x1812 
+DE: GNOME 42.9 
+WM: Mutter 
+WM Theme: Adwaita 
+Theme: Yaru [GTK2/3] 
+Icons: Yaru [GTK2/3] 
+Terminal: gnome-terminal 
+CPU: AMD Ryzen 5 5625U with Radeon Graphics (2) @ 2.295GHz 
+GPU: 00:02.0 VMware SVGA II Adapter 
+Memory: 7108MiB / 7846MiB 
 
 ```
