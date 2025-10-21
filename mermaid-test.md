@@ -57,7 +57,7 @@ erDiagram
 
 ```
 
-# step 1
+# Tag追加前
 ```mermaid
 erDiagram
 	direction TB
