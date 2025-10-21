@@ -1,6 +1,34 @@
 
 - https://docs.github.com/ja/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams
 
+# step 3
+
+簡略表記
+
+```mermaid
+erDiagram
+	direction LR
+	Employer {
+
+	}
+
+	Job {
+
+	}
+
+	JobTag {
+
+	}
+
+	Tag {
+
+	}
+
+	Employer||--o{Job:"hasMany"
+	JobTag||--||Tag:"belongsTo"
+	Job}|--|{JobTag:"  "
+```
+
 # step 2
 ```mermaid
 erDiagram
