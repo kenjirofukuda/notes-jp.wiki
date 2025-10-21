@@ -1,9 +1,7 @@
 
 - https://docs.github.com/ja/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams
 
-# step 3
-
-簡略表記
+# 概念的関連
 
 ```mermaid
 erDiagram
@@ -16,20 +14,16 @@ erDiagram
 
 	}
 
-	JobTag {
-
-	}
-
 	Tag {
 
 	}
 
-	Employer||--o{Job:"hasMany"
-	JobTag||--||Tag:"belongsTo"
-	Job}|--|{JobTag:"  "
+	Employer||--|{Job:"hasMany"
+	Job||--|{Tag:"  "
 ```
 
-# step 2
+# 内部的関連
+
 ```mermaid
 erDiagram
 	direction TB
