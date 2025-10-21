@@ -2,7 +2,7 @@
 ---
 config:
   layout: elk
-title: Sample title
+title:  GDS container relation
 ---
 erDiagram
 	direction LR
